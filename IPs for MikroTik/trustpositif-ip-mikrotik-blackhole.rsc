@@ -1,4 +1,4 @@
-# Generated on 2026-12-08T22:34:11Z, source: https://raw.githubusercontent.com/alsyundawy/TrustPositif-To-RPZ-Binary/refs/heads/main/alsyundawy-blocklist/ipaddress_isp
+# Generated on 2026-12-09T09:24:34Z, source: https://raw.githubusercontent.com/alsyundawy/TrustPositif-To-RPZ-Binary/refs/heads/main/alsyundawy-blocklist/ipaddress_isp
 /ip route
 remove [find comment="TrustPositif IP Blackhole"]
 add blackhole comment="TrustPositif IP Blackhole" disabled=no dst-address=103.105.48.16/32 gateway="" routing-table=main
