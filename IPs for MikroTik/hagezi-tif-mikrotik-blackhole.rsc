@@ -1,4 +1,4 @@
-# Generated on -12-2026T04:48:00Z, source: https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/ips/tif.txt
+# Generated on -12-2026T13:01:00Z, source: https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/ips/tif.txt
 /ip route
 remove [find comment="Hagezi TIF Blackhole"]
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=1.0.218.230 gateway="" routing-table=main
@@ -2125,6 +2125,7 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.229.69.1
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.229.70.48 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.235.128.19 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.235.194.34 gateway="" routing-table=main
+add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.237.106.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.237.106.196 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.238.39.247 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=23.239.3.66 gateway="" routing-table=main
@@ -6485,7 +6486,6 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.128.
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.128.250 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.128.251 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.128.252 gateway="" routing-table=main
-add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.129.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.129.52 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.129.56 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=45.156.129.57 gateway="" routing-table=main
@@ -10619,7 +10619,6 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.186.
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.186.254 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.17 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.22 gateway="" routing-table=main
-add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.27 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.28 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=66.132.195.30 gateway="" routing-table=main
@@ -12921,7 +12920,6 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.14.2
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.14.247 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.4 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.8 gateway="" routing-table=main
-add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.47 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.62 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=85.155.15.63 gateway="" routing-table=main
@@ -14124,6 +14122,7 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.229.52.2
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.8 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.12 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.18 gateway="" routing-table=main
+add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.25 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.32 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=91.230.168.34 gateway="" routing-table=main
@@ -16041,6 +16040,7 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.232.96.
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.234.19.114 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.234.19.117 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.234.94.197 gateway="" routing-table=main
+add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.234.112.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.234.235.223 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.236.113.77 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=104.236.148.183 gateway="" routing-table=main
@@ -26988,6 +26988,7 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.87.0.16
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.88.61.114 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.145.17 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.145.22 gateway="" routing-table=main
+add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.145.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.145.27 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.146.48 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=167.94.146.49 gateway="" routing-table=main
@@ -32105,7 +32106,6 @@ add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.37.71.2
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.37.152.80 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.46.255.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.46.255.86 gateway="" routing-table=main
-add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.47.62.24 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.47.62.29 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.47.62.31 gateway="" routing-table=main
 add blackhole comment="Hagezi TIF Blackhole" disabled=no dst-address=193.47.62.69 gateway="" routing-table=main
