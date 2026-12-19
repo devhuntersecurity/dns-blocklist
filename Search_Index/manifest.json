@@ -1,0 +1,1045 @@
+{
+  "project": "IDGuard DNS",
+  "format_version": 1,
+  "generated_from_commit": "4cb2709860d8e7fb6affac55670eb617f6d238be",
+  "generated_at": "2026-12-19T20:20:53.639986+00:00",
+  "storage_branch": "search-index",
+  "storage_path": "Search_Index",
+  "hash_algorithm": "SHA-256",
+  "shard_prefix_length": 2,
+  "shard_count": 256,
+  "source_entries": 10273618,
+  "unique_source_records": 10273604,
+  "unique_domains": 9134470,
+  "unique_blocklist_domains": 9087512,
+  "unique_whitelist_domains": 47920,
+  "block_whitelist_conflicts": 962,
+  "compressed_size_bytes": 106129463,
+  "largest_shard_bytes": 420615,
+  "shards": {
+    "00": {
+      "domains": 35722,
+      "compressed_bytes": 414717
+    },
+    "01": {
+      "domains": 35795,
+      "compressed_bytes": 416315
+    },
+    "02": {
+      "domains": 35854,
+      "compressed_bytes": 414544
+    },
+    "03": {
+      "domains": 35577,
+      "compressed_bytes": 412843
+    },
+    "04": {
+      "domains": 35841,
+      "compressed_bytes": 414241
+    },
+    "05": {
+      "domains": 35821,
+      "compressed_bytes": 415737
+    },
+    "06": {
+      "domains": 35838,
+      "compressed_bytes": 416254
+    },
+    "07": {
+      "domains": 35548,
+      "compressed_bytes": 414147
+    },
+    "08": {
+      "domains": 35721,
+      "compressed_bytes": 414488
+    },
+    "09": {
+      "domains": 35749,
+      "compressed_bytes": 414417
+    },
+    "0a": {
+      "domains": 35851,
+      "compressed_bytes": 417170
+    },
+    "0b": {
+      "domains": 35609,
+      "compressed_bytes": 413425
+    },
+    "0c": {
+      "domains": 35761,
+      "compressed_bytes": 415486
+    },
+    "0d": {
+      "domains": 35969,
+      "compressed_bytes": 417208
+    },
+    "0e": {
+      "domains": 35675,
+      "compressed_bytes": 414818
+    },
+    "0f": {
+      "domains": 35377,
+      "compressed_bytes": 410120
+    },
+    "10": {
+      "domains": 35956,
+      "compressed_bytes": 419650
+    },
+    "11": {
+      "domains": 35588,
+      "compressed_bytes": 414118
+    },
+    "12": {
+      "domains": 35495,
+      "compressed_bytes": 413259
+    },
+    "13": {
+      "domains": 35853,
+      "compressed_bytes": 415962
+    },
+    "14": {
+      "domains": 35620,
+      "compressed_bytes": 414274
+    },
+    "15": {
+      "domains": 35717,
+      "compressed_bytes": 415752
+    },
+    "16": {
+      "domains": 35683,
+      "compressed_bytes": 413762
+    },
+    "17": {
+      "domains": 36007,
+      "compressed_bytes": 418965
+    },
+    "18": {
+      "domains": 35528,
+      "compressed_bytes": 414421
+    },
+    "19": {
+      "domains": 35643,
+      "compressed_bytes": 414381
+    },
+    "1a": {
+      "domains": 35563,
+      "compressed_bytes": 412825
+    },
+    "1b": {
+      "domains": 35448,
+      "compressed_bytes": 412835
+    },
+    "1c": {
+      "domains": 35554,
+      "compressed_bytes": 411582
+    },
+    "1d": {
+      "domains": 35848,
+      "compressed_bytes": 417820
+    },
+    "1e": {
+      "domains": 35471,
+      "compressed_bytes": 412131
+    },
+    "1f": {
+      "domains": 35882,
+      "compressed_bytes": 417323
+    },
+    "20": {
+      "domains": 35378,
+      "compressed_bytes": 413563
+    },
+    "21": {
+      "domains": 35636,
+      "compressed_bytes": 415263
+    },
+    "22": {
+      "domains": 35570,
+      "compressed_bytes": 412265
+    },
+    "23": {
+      "domains": 35460,
+      "compressed_bytes": 410700
+    },
+    "24": {
+      "domains": 35543,
+      "compressed_bytes": 411699
+    },
+    "25": {
+      "domains": 35731,
+      "compressed_bytes": 415505
+    },
+    "26": {
+      "domains": 35821,
+      "compressed_bytes": 415700
+    },
+    "27": {
+      "domains": 35612,
+      "compressed_bytes": 414470
+    },
+    "28": {
+      "domains": 35581,
+      "compressed_bytes": 413337
+    },
+    "29": {
+      "domains": 35592,
+      "compressed_bytes": 415237
+    },
+    "2a": {
+      "domains": 35709,
+      "compressed_bytes": 415212
+    },
+    "2b": {
+      "domains": 35847,
+      "compressed_bytes": 415961
+    },
+    "2c": {
+      "domains": 35829,
+      "compressed_bytes": 415131
+    },
+    "2d": {
+      "domains": 35570,
+      "compressed_bytes": 412689
+    },
+    "2e": {
+      "domains": 35653,
+      "compressed_bytes": 413718
+    },
+    "2f": {
+      "domains": 35564,
+      "compressed_bytes": 413229
+    },
+    "30": {
+      "domains": 35789,
+      "compressed_bytes": 416301
+    },
+    "31": {
+      "domains": 35436,
+      "compressed_bytes": 411581
+    },
+    "32": {
+      "domains": 35807,
+      "compressed_bytes": 416386
+    },
+    "33": {
+      "domains": 35674,
+      "compressed_bytes": 415096
+    },
+    "34": {
+      "domains": 35491,
+      "compressed_bytes": 413820
+    },
+    "35": {
+      "domains": 35434,
+      "compressed_bytes": 413064
+    },
+    "36": {
+      "domains": 35335,
+      "compressed_bytes": 410531
+    },
+    "37": {
+      "domains": 35766,
+      "compressed_bytes": 415000
+    },
+    "38": {
+      "domains": 35747,
+      "compressed_bytes": 414252
+    },
+    "39": {
+      "domains": 35569,
+      "compressed_bytes": 415027
+    },
+    "3a": {
+      "domains": 35650,
+      "compressed_bytes": 414083
+    },
+    "3b": {
+      "domains": 35522,
+      "compressed_bytes": 411603
+    },
+    "3c": {
+      "domains": 35402,
+      "compressed_bytes": 410744
+    },
+    "3d": {
+      "domains": 35632,
+      "compressed_bytes": 413070
+    },
+    "3e": {
+      "domains": 35437,
+      "compressed_bytes": 410661
+    },
+    "3f": {
+      "domains": 35586,
+      "compressed_bytes": 412846
+    },
+    "40": {
+      "domains": 35611,
+      "compressed_bytes": 416518
+    },
+    "41": {
+      "domains": 35440,
+      "compressed_bytes": 411540
+    },
+    "42": {
+      "domains": 35652,
+      "compressed_bytes": 413462
+    },
+    "43": {
+      "domains": 35535,
+      "compressed_bytes": 414695
+    },
+    "44": {
+      "domains": 35809,
+      "compressed_bytes": 417025
+    },
+    "45": {
+      "domains": 35800,
+      "compressed_bytes": 416607
+    },
+    "46": {
+      "domains": 35786,
+      "compressed_bytes": 414851
+    },
+    "47": {
+      "domains": 35570,
+      "compressed_bytes": 413580
+    },
+    "48": {
+      "domains": 35631,
+      "compressed_bytes": 412594
+    },
+    "49": {
+      "domains": 35740,
+      "compressed_bytes": 415836
+    },
+    "4a": {
+      "domains": 36016,
+      "compressed_bytes": 419193
+    },
+    "4b": {
+      "domains": 35624,
+      "compressed_bytes": 413229
+    },
+    "4c": {
+      "domains": 35421,
+      "compressed_bytes": 411323
+    },
+    "4d": {
+      "domains": 35684,
+      "compressed_bytes": 415946
+    },
+    "4e": {
+      "domains": 35801,
+      "compressed_bytes": 414978
+    },
+    "4f": {
+      "domains": 35819,
+      "compressed_bytes": 415211
+    },
+    "50": {
+      "domains": 35556,
+      "compressed_bytes": 415196
+    },
+    "51": {
+      "domains": 35896,
+      "compressed_bytes": 417910
+    },
+    "52": {
+      "domains": 35855,
+      "compressed_bytes": 416535
+    },
+    "53": {
+      "domains": 35736,
+      "compressed_bytes": 413749
+    },
+    "54": {
+      "domains": 35858,
+      "compressed_bytes": 416245
+    },
+    "55": {
+      "domains": 35380,
+      "compressed_bytes": 410226
+    },
+    "56": {
+      "domains": 35729,
+      "compressed_bytes": 414030
+    },
+    "57": {
+      "domains": 35726,
+      "compressed_bytes": 413921
+    },
+    "58": {
+      "domains": 35346,
+      "compressed_bytes": 411976
+    },
+    "59": {
+      "domains": 35594,
+      "compressed_bytes": 412969
+    },
+    "5a": {
+      "domains": 35699,
+      "compressed_bytes": 414098
+    },
+    "5b": {
+      "domains": 35772,
+      "compressed_bytes": 414541
+    },
+    "5c": {
+      "domains": 35494,
+      "compressed_bytes": 411849
+    },
+    "5d": {
+      "domains": 35785,
+      "compressed_bytes": 416048
+    },
+    "5e": {
+      "domains": 35448,
+      "compressed_bytes": 411482
+    },
+    "5f": {
+      "domains": 35692,
+      "compressed_bytes": 416147
+    },
+    "60": {
+      "domains": 35880,
+      "compressed_bytes": 418314
+    },
+    "61": {
+      "domains": 35808,
+      "compressed_bytes": 416456
+    },
+    "62": {
+      "domains": 35202,
+      "compressed_bytes": 410941
+    },
+    "63": {
+      "domains": 35648,
+      "compressed_bytes": 415760
+    },
+    "64": {
+      "domains": 35678,
+      "compressed_bytes": 413578
+    },
+    "65": {
+      "domains": 35795,
+      "compressed_bytes": 415432
+    },
+    "66": {
+      "domains": 35834,
+      "compressed_bytes": 415022
+    },
+    "67": {
+      "domains": 35591,
+      "compressed_bytes": 413699
+    },
+    "68": {
+      "domains": 35693,
+      "compressed_bytes": 415439
+    },
+    "69": {
+      "domains": 35318,
+      "compressed_bytes": 409458
+    },
+    "6a": {
+      "domains": 35249,
+      "compressed_bytes": 409471
+    },
+    "6b": {
+      "domains": 35777,
+      "compressed_bytes": 415981
+    },
+    "6c": {
+      "domains": 35488,
+      "compressed_bytes": 412538
+    },
+    "6d": {
+      "domains": 35714,
+      "compressed_bytes": 416233
+    },
+    "6e": {
+      "domains": 35570,
+      "compressed_bytes": 411732
+    },
+    "6f": {
+      "domains": 35770,
+      "compressed_bytes": 416816
+    },
+    "70": {
+      "domains": 35816,
+      "compressed_bytes": 415505
+    },
+    "71": {
+      "domains": 35557,
+      "compressed_bytes": 413006
+    },
+    "72": {
+      "domains": 35789,
+      "compressed_bytes": 416989
+    },
+    "73": {
+      "domains": 35700,
+      "compressed_bytes": 414706
+    },
+    "74": {
+      "domains": 35698,
+      "compressed_bytes": 412623
+    },
+    "75": {
+      "domains": 35804,
+      "compressed_bytes": 415782
+    },
+    "76": {
+      "domains": 35738,
+      "compressed_bytes": 416195
+    },
+    "77": {
+      "domains": 36087,
+      "compressed_bytes": 419495
+    },
+    "78": {
+      "domains": 35560,
+      "compressed_bytes": 414016
+    },
+    "79": {
+      "domains": 35840,
+      "compressed_bytes": 415953
+    },
+    "7a": {
+      "domains": 35436,
+      "compressed_bytes": 411162
+    },
+    "7b": {
+      "domains": 35592,
+      "compressed_bytes": 411885
+    },
+    "7c": {
+      "domains": 35724,
+      "compressed_bytes": 414369
+    },
+    "7d": {
+      "domains": 35525,
+      "compressed_bytes": 409897
+    },
+    "7e": {
+      "domains": 35652,
+      "compressed_bytes": 415070
+    },
+    "7f": {
+      "domains": 35728,
+      "compressed_bytes": 414145
+    },
+    "80": {
+      "domains": 35973,
+      "compressed_bytes": 418277
+    },
+    "81": {
+      "domains": 35922,
+      "compressed_bytes": 417026
+    },
+    "82": {
+      "domains": 35650,
+      "compressed_bytes": 414542
+    },
+    "83": {
+      "domains": 35643,
+      "compressed_bytes": 414182
+    },
+    "84": {
+      "domains": 35593,
+      "compressed_bytes": 413349
+    },
+    "85": {
+      "domains": 35701,
+      "compressed_bytes": 415399
+    },
+    "86": {
+      "domains": 35671,
+      "compressed_bytes": 415280
+    },
+    "87": {
+      "domains": 35907,
+      "compressed_bytes": 416726
+    },
+    "88": {
+      "domains": 35580,
+      "compressed_bytes": 414162
+    },
+    "89": {
+      "domains": 35409,
+      "compressed_bytes": 411830
+    },
+    "8a": {
+      "domains": 35575,
+      "compressed_bytes": 412926
+    },
+    "8b": {
+      "domains": 35648,
+      "compressed_bytes": 414287
+    },
+    "8c": {
+      "domains": 35880,
+      "compressed_bytes": 415517
+    },
+    "8d": {
+      "domains": 35634,
+      "compressed_bytes": 414465
+    },
+    "8e": {
+      "domains": 35465,
+      "compressed_bytes": 413787
+    },
+    "8f": {
+      "domains": 35876,
+      "compressed_bytes": 414920
+    },
+    "90": {
+      "domains": 35882,
+      "compressed_bytes": 415169
+    },
+    "91": {
+      "domains": 35816,
+      "compressed_bytes": 417040
+    },
+    "92": {
+      "domains": 35668,
+      "compressed_bytes": 413204
+    },
+    "93": {
+      "domains": 35681,
+      "compressed_bytes": 414792
+    },
+    "94": {
+      "domains": 35731,
+      "compressed_bytes": 415756
+    },
+    "95": {
+      "domains": 35431,
+      "compressed_bytes": 411134
+    },
+    "96": {
+      "domains": 35599,
+      "compressed_bytes": 414147
+    },
+    "97": {
+      "domains": 36074,
+      "compressed_bytes": 418376
+    },
+    "98": {
+      "domains": 35742,
+      "compressed_bytes": 414661
+    },
+    "99": {
+      "domains": 35454,
+      "compressed_bytes": 412088
+    },
+    "9a": {
+      "domains": 35585,
+      "compressed_bytes": 415093
+    },
+    "9b": {
+      "domains": 35847,
+      "compressed_bytes": 417541
+    },
+    "9c": {
+      "domains": 35509,
+      "compressed_bytes": 411058
+    },
+    "9d": {
+      "domains": 35607,
+      "compressed_bytes": 414435
+    },
+    "9e": {
+      "domains": 35456,
+      "compressed_bytes": 413226
+    },
+    "9f": {
+      "domains": 35350,
+      "compressed_bytes": 411169
+    },
+    "a0": {
+      "domains": 35895,
+      "compressed_bytes": 416883
+    },
+    "a1": {
+      "domains": 35778,
+      "compressed_bytes": 416905
+    },
+    "a2": {
+      "domains": 35864,
+      "compressed_bytes": 416451
+    },
+    "a3": {
+      "domains": 35537,
+      "compressed_bytes": 415206
+    },
+    "a4": {
+      "domains": 35784,
+      "compressed_bytes": 414431
+    },
+    "a5": {
+      "domains": 35511,
+      "compressed_bytes": 414401
+    },
+    "a6": {
+      "domains": 35597,
+      "compressed_bytes": 413368
+    },
+    "a7": {
+      "domains": 35563,
+      "compressed_bytes": 412913
+    },
+    "a8": {
+      "domains": 35552,
+      "compressed_bytes": 414825
+    },
+    "a9": {
+      "domains": 35893,
+      "compressed_bytes": 417208
+    },
+    "aa": {
+      "domains": 35224,
+      "compressed_bytes": 411064
+    },
+    "ab": {
+      "domains": 35395,
+      "compressed_bytes": 411659
+    },
+    "ac": {
+      "domains": 35509,
+      "compressed_bytes": 414014
+    },
+    "ad": {
+      "domains": 35809,
+      "compressed_bytes": 414906
+    },
+    "ae": {
+      "domains": 35601,
+      "compressed_bytes": 413733
+    },
+    "af": {
+      "domains": 35634,
+      "compressed_bytes": 414812
+    },
+    "b0": {
+      "domains": 35462,
+      "compressed_bytes": 411179
+    },
+    "b1": {
+      "domains": 35723,
+      "compressed_bytes": 415084
+    },
+    "b2": {
+      "domains": 35544,
+      "compressed_bytes": 413675
+    },
+    "b3": {
+      "domains": 35670,
+      "compressed_bytes": 416350
+    },
+    "b4": {
+      "domains": 35931,
+      "compressed_bytes": 415665
+    },
+    "b5": {
+      "domains": 35798,
+      "compressed_bytes": 415072
+    },
+    "b6": {
+      "domains": 35439,
+      "compressed_bytes": 411925
+    },
+    "b7": {
+      "domains": 35556,
+      "compressed_bytes": 414076
+    },
+    "b8": {
+      "domains": 35910,
+      "compressed_bytes": 415722
+    },
+    "b9": {
+      "domains": 35508,
+      "compressed_bytes": 412604
+    },
+    "ba": {
+      "domains": 36047,
+      "compressed_bytes": 419013
+    },
+    "bb": {
+      "domains": 35643,
+      "compressed_bytes": 413628
+    },
+    "bc": {
+      "domains": 35756,
+      "compressed_bytes": 414455
+    },
+    "bd": {
+      "domains": 35820,
+      "compressed_bytes": 416668
+    },
+    "be": {
+      "domains": 35598,
+      "compressed_bytes": 413002
+    },
+    "bf": {
+      "domains": 35775,
+      "compressed_bytes": 417144
+    },
+    "c0": {
+      "domains": 35689,
+      "compressed_bytes": 414393
+    },
+    "c1": {
+      "domains": 35559,
+      "compressed_bytes": 412925
+    },
+    "c2": {
+      "domains": 35521,
+      "compressed_bytes": 413019
+    },
+    "c3": {
+      "domains": 35669,
+      "compressed_bytes": 412958
+    },
+    "c4": {
+      "domains": 35607,
+      "compressed_bytes": 413394
+    },
+    "c5": {
+      "domains": 35878,
+      "compressed_bytes": 413296
+    },
+    "c6": {
+      "domains": 35641,
+      "compressed_bytes": 415735
+    },
+    "c7": {
+      "domains": 35793,
+      "compressed_bytes": 417182
+    },
+    "c8": {
+      "domains": 35665,
+      "compressed_bytes": 415116
+    },
+    "c9": {
+      "domains": 35924,
+      "compressed_bytes": 417761
+    },
+    "ca": {
+      "domains": 35882,
+      "compressed_bytes": 418268
+    },
+    "cb": {
+      "domains": 35678,
+      "compressed_bytes": 414126
+    },
+    "cc": {
+      "domains": 35404,
+      "compressed_bytes": 410928
+    },
+    "cd": {
+      "domains": 35730,
+      "compressed_bytes": 415704
+    },
+    "ce": {
+      "domains": 36271,
+      "compressed_bytes": 420615
+    },
+    "cf": {
+      "domains": 35851,
+      "compressed_bytes": 416495
+    },
+    "d0": {
+      "domains": 35581,
+      "compressed_bytes": 412982
+    },
+    "d1": {
+      "domains": 35995,
+      "compressed_bytes": 417442
+    },
+    "d2": {
+      "domains": 35515,
+      "compressed_bytes": 413629
+    },
+    "d3": {
+      "domains": 35775,
+      "compressed_bytes": 417984
+    },
+    "d4": {
+      "domains": 35826,
+      "compressed_bytes": 417174
+    },
+    "d5": {
+      "domains": 35517,
+      "compressed_bytes": 411717
+    },
+    "d6": {
+      "domains": 35699,
+      "compressed_bytes": 414533
+    },
+    "d7": {
+      "domains": 35972,
+      "compressed_bytes": 415651
+    },
+    "d8": {
+      "domains": 35783,
+      "compressed_bytes": 414762
+    },
+    "d9": {
+      "domains": 35719,
+      "compressed_bytes": 414399
+    },
+    "da": {
+      "domains": 35825,
+      "compressed_bytes": 416096
+    },
+    "db": {
+      "domains": 35590,
+      "compressed_bytes": 413072
+    },
+    "dc": {
+      "domains": 35561,
+      "compressed_bytes": 410468
+    },
+    "dd": {
+      "domains": 35423,
+      "compressed_bytes": 411658
+    },
+    "de": {
+      "domains": 35937,
+      "compressed_bytes": 418430
+    },
+    "df": {
+      "domains": 35642,
+      "compressed_bytes": 412316
+    },
+    "e0": {
+      "domains": 35727,
+      "compressed_bytes": 416632
+    },
+    "e1": {
+      "domains": 35879,
+      "compressed_bytes": 417118
+    },
+    "e2": {
+      "domains": 35717,
+      "compressed_bytes": 413982
+    },
+    "e3": {
+      "domains": 35222,
+      "compressed_bytes": 408458
+    },
+    "e4": {
+      "domains": 36016,
+      "compressed_bytes": 418021
+    },
+    "e5": {
+      "domains": 35904,
+      "compressed_bytes": 416470
+    },
+    "e6": {
+      "domains": 35524,
+      "compressed_bytes": 413979
+    },
+    "e7": {
+      "domains": 35813,
+      "compressed_bytes": 416399
+    },
+    "e8": {
+      "domains": 35373,
+      "compressed_bytes": 410952
+    },
+    "e9": {
+      "domains": 35494,
+      "compressed_bytes": 412658
+    },
+    "ea": {
+      "domains": 35813,
+      "compressed_bytes": 415630
+    },
+    "eb": {
+      "domains": 36254,
+      "compressed_bytes": 419811
+    },
+    "ec": {
+      "domains": 36164,
+      "compressed_bytes": 419876
+    },
+    "ed": {
+      "domains": 35417,
+      "compressed_bytes": 411432
+    },
+    "ee": {
+      "domains": 36014,
+      "compressed_bytes": 417180
+    },
+    "ef": {
+      "domains": 36006,
+      "compressed_bytes": 417872
+    },
+    "f0": {
+      "domains": 35862,
+      "compressed_bytes": 416615
+    },
+    "f1": {
+      "domains": 35644,
+      "compressed_bytes": 414835
+    },
+    "f2": {
+      "domains": 35873,
+      "compressed_bytes": 417418
+    },
+    "f3": {
+      "domains": 35399,
+      "compressed_bytes": 410863
+    },
+    "f4": {
+      "domains": 35759,
+      "compressed_bytes": 415857
+    },
+    "f5": {
+      "domains": 35883,
+      "compressed_bytes": 416637
+    },
+    "f6": {
+      "domains": 35627,
+      "compressed_bytes": 413128
+    },
+    "f7": {
+      "domains": 35506,
+      "compressed_bytes": 412858
+    },
+    "f8": {
+      "domains": 35955,
+      "compressed_bytes": 419152
+    },
+    "f9": {
+      "domains": 35466,
+      "compressed_bytes": 412018
+    },
+    "fa": {
+      "domains": 35607,
+      "compressed_bytes": 412811
+    },
+    "fb": {
+      "domains": 35877,
+      "compressed_bytes": 417074
+    },
+    "fc": {
+      "domains": 35532,
+      "compressed_bytes": 412004
+    },
+    "fd": {
+      "domains": 35626,
+      "compressed_bytes": 414533
+    },
+    "fe": {
+      "domains": 35864,
+      "compressed_bytes": 417721
+    },
+    "ff": {
+      "domains": 35943,
+      "compressed_bytes": 417724
+    }
+  }
+}
